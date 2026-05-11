@@ -214,7 +214,18 @@ Eksempel 3: (["En", "To", "Tre"], "Fire") --> ["En", "To", "Tre", "Fire"]
 Eksempel 4: (["En", "To", "Tre"], "To") --> ["En", "Tre"]
 
 ******************************************************************************/
+const checker = (array, string) => {
+  const index = array.indexOf(string);
+  if (index !== -1) {
+    array.splice(index, 1);
+    return array;
+  } else {
+    array.push(string);
+    return array;
+  }
+};
 
+console.log(checker(["Rød", "Grønn", "Blå"], "Grønn"));
 /******************************************************************************
 8.
 
