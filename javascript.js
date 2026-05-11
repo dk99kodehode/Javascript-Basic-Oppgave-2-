@@ -25,13 +25,13 @@ const OddeTall = [1, 3, 5, 7, 9, 11];
 
 const checkItem = (odd) => {
   if (OddeTall.includes(odd)) {
-    return "Your number is odd";
+    return "Your number is ODD";
   } else {
-    return "Your number is even";
+    return "Your number is EVEN";
   }
 };
 
-console.log(checkItem(1));
+console.log(checkItem(3));
 
 /******************************************************************************
 2.
@@ -108,23 +108,23 @@ Eksempel 2: ["En", "To", "Tre", "Fire", "Fem", "Seks"] skal returnere
 
 const colors = ["Rød", "Grønn", "Blå", "Gul"];
 
-function removeFirstandLast(colors) {
+function removeFirstandLastColor(colors) {
   colors.shift();
   colors.pop();
   return colors;
 }
 
-console.log(removeFirstandLast(colors));
+console.log(removeFirstandLastColor(colors));
 
-const number = ["En", "To", "Tre", "Fire", "Fem", "Seks"];
+const numbers = ["En", "To", "Tre", "Fire", "Fem", "Seks"];
 
-function removeFirstandLast2(number) {
-  number.shift();
-  number.pop();
-  return number;
+function removeFirstandLastNumber(numbers) {
+  numbers.shift();
+  numbers.pop();
+  return numbers;
 }
 
-console.log(removeFirstandLast2(number));
+console.log(removeFirstandLastNumber(numbers));
 
 /******************************************************************************
 5.
@@ -152,15 +152,15 @@ function updateString(string) {
   return newString;
 }
 
-const stringMetoder = " Det er vanskelig å bruke metoder ";
+const stringMethods = " Det er vanskelig å bruke metoder ";
 
-function bytteOrd(stringMetoder) {
-  const newStringMetoder = stringMetoder.replace("vanskelig", "gøy").trim();
-  return newStringMetoder;
+function changeString(stringMethods) {
+  const newStringMethods = stringMethods.replace("vanskelig", "gøy").trim();
+  return newStringMethods;
 }
 
 console.log(updateString(string));
-console.log(bytteOrd(stringMetoder));
+console.log(changeString(stringMethods));
 
 /******************************************************************************
 6.
