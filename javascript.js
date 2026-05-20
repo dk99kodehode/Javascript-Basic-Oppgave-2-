@@ -21,17 +21,15 @@ funksjonen)
 
 ******************************************************************************/
 
-const OddeTall = [1, 3, 5, 7, 9, 11];
-
-const checkItem = (odd) => {
-  if (OddeTall.includes(odd)) {
+const checkItem = (number) => {
+  if (number % 2 == 1) {
     return "Your number is ODD";
   } else {
     return "Your number is EVEN";
   }
 };
 
-console.log(checkItem(3));
+console.log(checkItem(1));
 
 /******************************************************************************
 2.
